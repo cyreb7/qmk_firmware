@@ -1,0 +1,77 @@
+{
+  "name": "Dactyl Manuform 3x5+3",
+  "vendorId": "0x444D",
+  "productId": "0x3536",
+  "matrix": {
+    "rows": 10,
+    "cols": 5
+  },
+  "layouts": {
+    "keymap": [
+      [
+        {
+          "x": 0,
+          "y": 0
+        },
+        "0,0\n\n\n\n\n\n\n\n\ne",
+        "0,1\n\n\n\n\n\n\n\n\ne",
+        "0,2\n\n\n\n\n\n\n\n\ne",
+        "0,3\n\n\n\n\n\n\n\n\ne",
+        "0,4\n\n\n\n\n\n\n\n\ne",
+        {
+          "x": 1
+        },
+        "5,0\n\n\n\n\n\n\n\n\ne",
+        "5,1\n\n\n\n\n\n\n\n\ne",
+        "5,2\n\n\n\n\n\n\n\n\ne",
+        "5,3\n\n\n\n\n\n\n\n\ne",
+        "5,4\n\n\n\n\n\n\n\n\ne"
+      ],
+      [
+        "1,0\n\n\n\n\n\n\n\n\ne",
+        "1,1\n\n\n\n\n\n\n\n\ne",
+        "1,2\n\n\n\n\n\n\n\n\ne",
+        "1,3\n\n\n\n\n\n\n\n\ne",
+        "1,4\n\n\n\n\n\n\n\n\ne",
+        {
+          "x": 1
+        },
+        "6,0\n\n\n\n\n\n\n\n\ne",
+        "6,1\n\n\n\n\n\n\n\n\ne",
+        "6,2\n\n\n\n\n\n\n\n\ne",
+        "6,3\n\n\n\n\n\n\n\n\ne",
+        "6,4\n\n\n\n\n\n\n\n\ne"
+      ],
+      [
+        "2,0\n\n\n\n\n\n\n\n\ne",
+        "2,1\n\n\n\n\n\n\n\n\ne",
+        "2,2\n\n\n\n\n\n\n\n\ne",
+        "2,3\n\n\n\n\n\n\n\n\ne",
+        "2,4\n\n\n\n\n\n\n\n\ne",
+        {
+          "x": 1
+        },
+        "7,0\n\n\n\n\n\n\n\n\ne",
+        "7,1\n\n\n\n\n\n\n\n\ne",
+        "7,2\n\n\n\n\n\n\n\n\ne",
+        "7,3\n\n\n\n\n\n\n\n\ne",
+        "7,4\n\n\n\n\n\n\n\n\ne"
+      ],
+      [
+        {
+          "x": 2,
+          "y": 0.25
+        },
+        "3,3\n\n\n\n\n\n\n\n\ne",
+        "3,4\n\n\n\n\n\n\n\n\ne",
+        "4,4\n\n\n\n\n\n\n\n\ne",
+        {
+          "x": 1
+        },
+        "9,0\n\n\n\n\n\n\n\n\ne",
+        "8,0\n\n\n\n\n\n\n\n\ne",
+        "8,1\n\n\n\n\n\n\n\n\ne"
+      ]
+    ]
+  }
+}

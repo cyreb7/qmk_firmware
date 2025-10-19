@@ -18,27 +18,6 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #pragma once
 
-#include "config_common.h"
-
-#define PRODUCT_ID      0x3536
-#define DEVICE_VER      0x0003
-#define PRODUCT         Dactyl-Manuform (3x5+3)
-
-/* key matrix size */
-// Rows are doubled-up
-#define MATRIX_ROWS 10
-#define MATRIX_COLS 5
-
-// wiring of each half
-#define MATRIX_COL_PINS { C6, D7, E6, B4, B5 }
-#define MATRIX_ROW_PINS { F7, B1, B3, B2, B6 }
-
-#define DIODE_DIRECTION COL2ROW
-
-// WS2812 RGB LED strip input and number of LEDs
-#define RGB_DI_PIN D3
-#define RGBLED_NUM 12
-
 /* define if matrix has ghost */
 //#define MATRIX_HAS_GHOST
 
@@ -49,3 +28,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 // https://github.com/qmk/qmk_firmware/blob/master/docs/feature_split_keyboard.md#handedness-by-eeprom
 #define EE_HANDS
+
+// VIA configuration - support up to 6 layers
+#ifdef VIA_ENABLE
+    #define DYNAMIC_KEYMAP_LAYER_COUNT 6
+#endif
